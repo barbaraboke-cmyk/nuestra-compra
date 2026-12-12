@@ -1,0 +1,28 @@
+NUESTRA COMPRA V2
+
+Contenido:
+- index.html: aplicación web actualizada.
+- actualizar_supabase_v2.sql: permisos de recetas, categorías iniciales y Realtime.
+- supabase_setup.sql: SQL original de la primera versión (no volver a ejecutarlo si ya está configurado).
+
+ANTES DE PUBLICAR
+1. En Supabase > SQL Editor, ejecuta actualizar_supabase_v2.sql una sola vez.
+2. Comprueba que termina sin errores.
+3. Sube el contenido de esta carpeta al repositorio GitHub, sustituyendo el index.html anterior y añadiendo el SQL y este LEEME.
+4. Publica desde el hosting conectado al repositorio.
+
+NOVEDADES V2
+- Edición de nombres ES/FR y categoría de productos desde Ajustes.
+- Sección Recetas con categorías ES/FR, recetas, descripciones, instrucciones, URL de imagen e ingredientes con cantidad/unidad.
+- Añadir cada ingrediente individualmente a la cesta o añadir todos los ingredientes.
+- Si el ingrediente coincide con un producto del catálogo, se reutiliza; si no existe, se crea como producto para poder añadirlo.
+- Las tablas de recetas se consultan y sincronizan con Supabase Realtime.
+
+IMÁGENES
+En esta versión se pega una URL pública de imagen. No incluye generación automática ni subida de archivos a Storage. Eso requiere configurar un proveedor/almacenamiento adicional.
+
+IMPORTANTE
+- Mantén la URL y la clave publicable de Supabase que ya están configuradas en el index.html de tu proyecto.
+- Nunca publiques claves secretas ni service_role.
+- La edición de productos también actualiza las líneas pendientes vinculadas a ese producto.
+- Revisa la app en móvil antes de sustituir la versión que está en uso.
