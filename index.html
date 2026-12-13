@@ -38,6 +38,40 @@ input,select,textarea{max-width:100%;min-width:0}
  .recipe-actions>*{flex:1 1 100%}
 }
 @media(max-width:360px){.bottom button{font-size:11px}.wrap{padding-inline:9px}.hero{padding:15px}}
+
+/* Corrección del ancho del formulario de calendario en iPhone y iPad */
+.calendar-form{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:9px;
+  width:100%;
+  min-width:0;
+}
+.calendar-form > label{
+  display:block;
+  width:100%;
+  min-width:0;
+  max-width:100%;
+}
+.calendar-form .field,
+.calendar-form input[type="date"],
+.calendar-form select{
+  display:block;
+  box-sizing:border-box;
+  width:100%;
+  min-width:0;
+  max-width:100%;
+}
+.calendar-form input[type="date"]{
+  -webkit-appearance:none;
+  appearance:none;
+  font-size:16px;
+  padding:12px 8px;
+}
+@media(max-width:600px){
+  .calendar-form{grid-template-columns:minmax(0,1fr)}
+}
+
 </style></head><body>
 <div id="auth" class="auth hide"><div class="brand"><div class="logo">🧺</div><div><h1>Nuestra compra</h1><small>La lista compartida de casa</small></div></div><div class="panel stack" style="margin-top:25px"><h2>¡Hola!</h2><p class="muted">Entra con tu correo para ver la lista compartida.</p><input id="email" class="field" type="email" placeholder="Correo electrónico"><input id="password" class="field" type="password" placeholder="Contraseña"><button class="btn" id="login">Iniciar sesión</button><button class="btn secondary" id="signup">Crear cuenta</button><div class="note">La cuenta debe estar autorizada en la configuración privada de la aplicación.</div></div></div>
 <div id="app" class="hide"><div class="wrap"><header class="top"><div class="brand"><div class="logo">🧺</div><div><h1>Nuestra compra</h1><small>Una lista para los dos</small></div></div><span class="pill" id="connection">Sin conectar</span></header>
